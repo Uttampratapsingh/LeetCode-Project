@@ -1,0 +1,127 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.2.1",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "projectFileMap": {},
+    "nonProjectFiles": [
+      {
+        "file": ".DS_Store",
+        "hash": "406293262232477106"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "18013069190585192560"
+      },
+      {
+        "file": "README.md",
+        "hash": "1256955728162913721"
+      },
+      {
+        "file": "dependency-graph.svg",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "graph.svg",
+        "hash": "4189745182334906566"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "14627938337805182438"
+      },
+      {
+        "file": "package.json",
+        "hash": "16415315254506096942"
+      },
+      {
+        "file": "src/.DS_Store",
+        "hash": "5221804959020874021"
+      },
+      {
+        "file": "src/config/db.config.js",
+        "hash": "16311235752159258645"
+      },
+      {
+        "file": "src/config/server.config.js",
+        "hash": "9283263295948803656"
+      },
+      {
+        "file": "src/controllers/index.js",
+        "hash": "2873083790450213102"
+      },
+      {
+        "file": "src/controllers/problem.controller.js",
+        "hash": "17730568453971294819"
+      },
+      {
+        "file": "src/errors/badrequest.error.js",
+        "hash": "17270311582768619278"
+      },
+      {
+        "file": "src/errors/base.error.js",
+        "hash": "10010283678829972127"
+      },
+      {
+        "file": "src/errors/internalServer.error.js",
+        "hash": "3115651556751451681"
+      },
+      {
+        "file": "src/errors/notImplemented.error.js",
+        "hash": "516455994625077580"
+      },
+      {
+        "file": "src/errors/notfound.error.js",
+        "hash": "32905517019096536"
+      },
+      {
+        "file": "src/index.js",
+        "hash": "4991704476146308034"
+      },
+      {
+        "file": "src/models/index.js",
+        "hash": "3107592666822353118"
+      },
+      {
+        "file": "src/models/problem.model.js",
+        "hash": "9052377672529018610"
+      },
+      {
+        "file": "src/repositories/index.js",
+        "hash": "3504384180933513199"
+      },
+      {
+        "file": "src/repositories/problem.repositories.js",
+        "hash": "734909879341583684"
+      },
+      {
+        "file": "src/routes/index.js",
+        "hash": "14472707167741073370"
+      },
+      {
+        "file": "src/routes/v1/index.js",
+        "hash": "9419746861502310345"
+      },
+      {
+        "file": "src/routes/v1/problems.routes.js",
+        "hash": "16092825759333657362"
+      },
+      {
+        "file": "src/services/index.js",
+        "hash": "16577612029498262058"
+      },
+      {
+        "file": "src/services/problem.service.js",
+        "hash": "10000077471959291238"
+      },
+      {
+        "file": "src/utils/errorHandler.js",
+        "hash": "553714331359186145"
+      },
+      {
+        "file": "src/utils/markdownSanitizer.js",
+        "hash": "15496936161372300874"
+      }
+    ]
+  }
+}
